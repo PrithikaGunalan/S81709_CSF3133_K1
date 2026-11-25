@@ -1,0 +1,173 @@
+/* Base page styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1e293b;
+  padding: 20px;
+}
+
+/* Main card container */
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Header section */
+.game-header {
+  background-color: #164a6e;
+  color: #ffffff;
+  padding: 22px 26px;
+}
+
+.game-header h1 {
+  margin-bottom: 6px;
+}
+
+/* Sections */
+section,
+.player-section,
+.game-section,
+.result-section {
+  padding: 18px 26px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Input field */
+input[type="text"] {
+  padding: 8px 12px;
+  font-size: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  margin: 0 8px;
+}
+
+#welcomeMsg {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #164a6e;
+}
+
+/* Buttons with hover effect */
+button {
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #2575b8;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #18568a;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.choice-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+/* Player vs Computer cards and images */
+.arena {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 36px;
+  text-align: center;
+}
+
+.arena img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-top: 8px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 8px;
+  background-color: #f8fafc;
+}
+
+.vs-label {
+  font-size: 20px;
+  font-weight: bold;
+  color: #64748b;
+}
+
+/* Result & scoreboard */
+#result {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  min-height: 24px;
+}
+
+.scoreboard {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* History table */
+#history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  margin-bottom: 14px;
+}
+
+#history th,
+#history td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+#history th {
+  background-color: #164a6e;
+  color: #ffffff;
+}
+
+#history tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+#summaryText {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+/* Centered footer */
+.game-footer {
+  padding: 14px 24px;
+  background-color: #f1f5f9;
+  font-size: 13px;
+  color: #475569;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  text-align: center;
+}

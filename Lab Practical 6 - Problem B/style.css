@@ -1,0 +1,108 @@
+/* Part 2 (Item 9): Base page styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  padding: 28px 36px;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Form container styling */
+form {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 22px 26px;
+  max-width: 720px;
+  margin-bottom: 22px;
+}
+
+label {
+  display: inline-block;
+  width: 120px;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+input[type="text"] {
+  width: 240px;
+  padding: 9px 12px;
+  font-size: 15px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+/* Button styling with hover effect */
+button {
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Result and timestamp text */
+#result {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+#checkedTime {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 18px;
+}
+
+/* Grade table styling (borders, padding, header background) */
+#tableContainer table {
+  width: 320px;
+  border-collapse: collapse;
+  margin-top: 16px;
+  background-color: #ffffff;
+}
+
+#tableContainer th,
+#tableContainer td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 14px;
+  text-align: center;
+  font-size: 15px;
+}
+
+#tableContainer th {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+#tableContainer tr:nth-child(even) {
+  background-color: #f8fafc;
+}
