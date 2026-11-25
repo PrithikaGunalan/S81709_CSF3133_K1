@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <!-- Header introducing the quiz -->
+    <header class="quiz-header">
+      <h1>Web &amp; Computer Science Quiz</h1>
+      <p>Test your knowledge with shuffled multiple-choice questions before the timer runs out!</p>
+    </header>
+
+    <!-- Main quiz section: question, options, and timer -->
+    <main class="quiz-body">
+      <div class="status-bar">
+        <span id="question-progress">Question 1 of 5</span>
+        <span id="timer" class="timer">Time Left: 15s</span>
+      </div>
+
+      <h2 id="question-text" class="question-text">Loading question...</h2>
+
+      <div id="options-container" class="options-container" role="radiogroup" aria-label="Answer options">
+        <!-- Answer option buttons are injected dynamically via JavaScript -->
+      </div>
+
+      <!-- Feedback container (correct / incorrect / time up) -->
+      <div id="feedback-section" class="feedback-section" aria-live="polite">
+        <p id="feedback-text" class="feedback-text"></p>
+      </div>
+
+      <!-- Action buttons to submit answer and move to next question -->
+      <div class="controls">
+        <button type="button" id="submit-btn" class="btn btn-primary">Submit Answer</button>
+        <button type="button" id="next-btn" class="btn btn-secondary" disabled>Next Question</button>
+        <button type="button" id="restart-btn" class="btn btn-outline hidden">Restart Quiz</button>
+      </div>
+    </main>
+
+    <!-- Footer to display the user's score after finishing -->
+    <footer id="quiz-footer" class="quiz-footer">
+      <p id="score-display">Current Score: 0</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
