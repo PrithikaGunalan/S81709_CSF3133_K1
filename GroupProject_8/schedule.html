@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maritime vessel sailing timetables with arrival dates, departure dates, and port destinations.">
+    <title>Vessel Schedule | Maritime Logistics Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <header>
+    <div class="logo-area">
+        <img src="images/logo.jpg" alt="Maritime Logistics Management System Logo" class="logo-img">
+        <div class="logo-text">
+            <h1>Maritime Logistics Management System</h1>
+        </div>
+    </div>
+</header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">User Login</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="cargo.html">Cargo Management</a></li>
+            <li><a href="schedule.html" class="active">Vessel Schedule</a></li>
+            <li><a href="tracking.html">Shipment Tracking</a></li>
+            <li><a href="admin.html">Admin Dashboard</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="page-header">
+            <h2>Vessel Sailing Timetables</h2>
+            <p>Check upcoming vessel arrivals, departures, and international port destinations.</p>
+        </div>
+
+        <section class="table-container">
+            <div class="search-bar">
+                <input type="text" id="scheduleSearch" onkeyup="filterTable('scheduleSearch', 'scheduleTableBody')" placeholder="Filter by Vessel Name or Destination Port...">
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Voyage No.</th>
+                        <th>Vessel Name</th>
+                        <th>Arrival Date</th>
+                        <th>Departure Date</th>
+                        <th>Port Destination</th>
+                    </tr>
+                </thead>
+                <tbody id="scheduleTableBody">
+                    <tr>
+                        <td>VOY-801</td>
+                        <td>MV Terengganu Star</td>
+                        <td>01 Dec 2026</td>
+                        <td>03 Dec 2026</td>
+                        <td>Port of Singapore</td>
+                    </tr>
+                    <tr>
+                        <td>VOY-802</td>
+                        <td>MV Ocean Pioneer</td>
+                        <td>04 Dec 2026</td>
+                        <td>06 Dec 2026</td>
+                        <td>Port of Rotterdam</td>
+                    </tr>
+                    <tr>
+                        <td>VOY-803</td>
+                        <td>MV Eastern Horizon</td>
+                        <td>08 Dec 2026</td>
+                        <td>10 Dec 2026</td>
+                        <td>Port of Tokyo</td>
+                    </tr>
+                    <tr>
+                        <td>VOY-804</td>
+                        <td>MV Nusantara Express</td>
+                        <td>12 Dec 2026</td>
+                        <td>14 Dec 2026</td>
+                        <td>Port of Shanghai</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Maritime Logistics Management System. All Rights Reserved.</p>
+        <p>Support Email: <a href="mailto:support@maritimelogistics.my">support@maritimelogistics.my</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

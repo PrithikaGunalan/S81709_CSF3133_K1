@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Secure user login portal for staff, clients, and administrators.">
+    <title>User Login | Maritime Logistics Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header>
+    <div class="logo-area">
+        <img src="images/logo.jpg" alt="Maritime Logistics Management System Logo" class="logo-img">
+        <div class="logo-text">
+            <h1>Maritime Logistics Management System</h1>
+        </div>
+    </div>
+</header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html" class="active">User Login</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="cargo.html">Cargo Management</a></li>
+            <li><a href="schedule.html">Vessel Schedule</a></li>
+            <li><a href="tracking.html">Shipment Tracking</a></li>
+            <li><a href="admin.html">Admin Dashboard</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="login-wrapper form-box">
+            <h2 class="page-header">Portal Authentication</h2>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="username">Username or Email</label>
+                    <input type="text" id="username" placeholder="Enter your username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <div class="form-group">
+                    <label for="role">User Role</label>
+                    <select id="role">
+                        <option value="Staff">Operations Staff</option>
+                        <option value="Client">Commercial Client</option>
+                        <option value="Admin">System Administrator</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">LOGIN</button>
+            </form>
+            <div id="loginMessage" class="alert-box hidden"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Maritime Logistics Management System. All Rights Reserved.</p>
+        <p>Support Email: <a href="mailto:support@maritimelogistics.my">support@maritimelogistics.my</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
