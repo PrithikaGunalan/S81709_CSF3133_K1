@@ -1,0 +1,275 @@
+/* General Reset & Smooth Scroll */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f9f6f0;
+    color: #2c2520;
+}
+
+/* 3. Side Navigation */
+.sidenav {
+    height: 100%;
+    width: 165px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #2d4739;
+    padding-top: 20px;
+    z-index: 100;
+}
+
+.sidenav a {
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #f4efe6;
+    display: block;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.sidenav a:hover {
+    background-color: #466b57;
+    color: #ffffff;
+}
+
+.main {
+    margin-left: 165px;
+}
+
+/* 1. Transparent Image Text */
+.img-container {
+    position: relative;
+    width: 100%;
+}
+
+.img-container img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+.transparent-text {
+    position: absolute;
+    bottom: 0;
+    background-color: rgba(30, 48, 38, 0.78);
+    color: #ffffff;
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+}
+
+/* General Section Styling */
+.section {
+    padding: 40px 20px;
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.btn {
+    background-color: #2d4739;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #1f3328;
+}
+
+/* 4. Automatic Slideshow */
+.slideshow-box {
+    position: relative;
+}
+
+.mySlides {
+    display: none;
+    position: relative;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.caption {
+    background-color: rgba(45, 71, 57, 0.88);
+    color: #ffffff;
+    padding: 12px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    border-radius: 0 0 8px 8px;
+    font-weight: bold;
+}
+
+/* 5. Profile Card */
+.card {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    max-width: 310px;
+    margin: auto;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 8px;
+    border-top: 4px solid #2d4739;
+}
+
+.card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.title {
+    color: #5c6b62;
+    font-size: 15px;
+    margin: 6px 0 10px;
+}
+
+.social-links {
+    margin-top: 14px;
+}
+
+.social-links a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #2d4739;
+    margin: 0 8px;
+}
+
+.social-links a:hover {
+    color: #466b57;
+}
+
+/* 6. Progress Bar */
+.progress-container {
+    width: 100%;
+    background-color: #e2dcd0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 80%;
+    height: 28px;
+    background-color: #b5651d;
+    text-align: center;
+    line-height: 28px;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: width 0.8s ease;
+}
+
+/* 7. Collapsible Section */
+.collapsible {
+    background-color: #2d4739;
+    color: #ffffff;
+    cursor: pointer;
+    padding: 15px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    margin-top: 8px;
+    border-radius: 4px;
+}
+
+.collapsible:hover,
+.collapsible.active {
+    background-color: #466b57;
+}
+
+.content {
+    padding: 12px 15px;
+    display: none;
+    overflow: hidden;
+    background-color: #ffffff;
+    border: 1px solid #dcd5c9;
+    border-top: none;
+    text-align: left;
+    border-radius: 0 0 4px 4px;
+}
+
+/* 2. Form on Image */
+.form-img-container {
+    background-image: url("https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1600&q=80");
+    min-height: 400px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    padding: 40px 20px;
+}
+
+.form-box {
+    max-width: 340px;
+    margin: auto;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.form-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 16px 0;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background-color: #f9f6f0;
+}
+
+.toggle-text {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.toggle-text a {
+    color: #2d4739;
+    font-weight: bold;
+}
+
+/* Responsive Layout for Small Screens */
+@media screen and (max-width: 600px) {
+    .sidenav {
+        width: 100%;
+        height: auto;
+        position: sticky;
+        top: 0;
+        padding-top: 0;
+        display: flex;
+        overflow-x: auto;
+    }
+
+    .sidenav a {
+        flex: 0 0 auto;
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    .main {
+        margin-left: 0;
+    }
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 7 - Famous Book Store</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- 3. Side Navigation -->
+    <nav class="sidenav" aria-label="Side Navigation">
+        <a href="#home">Home</a>
+        <a href="#books">Bestsellers</a>
+        <a href="#curator">Curator</a>
+        <a href="#goal">Reading Goal</a>
+        <a href="#faq">FAQ</a>
+        <a href="#member">Member</a>
+    </nav>
+
+    <main class="main">
+
+        <!-- 1. Transparent Image Text -->
+        <header id="home" class="img-container">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=80" alt="Famous Book Store Library">
+            <div class="transparent-text">
+                <h1>Famous Book Store</h1>
+                <p>Discover bestselling novels, study guides, and cozy reads online.</p>
+            </div>
+        </header>
+
+        <!-- 4. Automatic Slideshow with Book Captions -->
+        <section id="books" class="section">
+            <h2>Featured Bestsellers</h2>
+            <div class="slideshow-box">
+                <div class="mySlides">
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=1200&q=80" alt="Fiction Novel">
+                    <div class="caption">The Midnight Library — RM 45</div>
+                </div>
+                <div class="mySlides">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1200&q=80" alt="Classic Literature">
+                    <div class="caption">Modern Classic Collection — RM 55</div>
+                </div>
+                <div class="mySlides">
+                    <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=1200&q=80" alt="Self Growth Book">
+                    <div class="caption">Atomic Habits (Paperback) — RM 49</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card -->
+        <section id="curator" class="section">
+            <h2>Store Curator</h2>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80" alt="Book Curator Hannah Lee">
+                <h3>Hannah Lee</h3>
+                <p class="title">Founder &amp; Head Book Reviewer</p>
+                <p>Recommending inspiring stories and must-read books for readers across Malaysia.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://goodreads.com" target="_blank" rel="noopener noreferrer" aria-label="Goodreads"><i class="fab fa-goodreads"></i></a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Progress Bar -->
+        <section id="goal" class="section">
+            <h2>2026 Community Book Donation Drive (80%)</h2>
+            <div class="progress-container">
+                <div id="myBar" class="progress-bar">80%</div>
+            </div>
+            <button type="button" class="btn" onclick="moveBar()">Update Donation Progress</button>
+        </section>
+
+        <!-- 7. Collapsible Section -->
+        <section id="faq" class="section">
+            <h2>Famous Book Store FAQs</h2>
+            <button type="button" class="collapsible">How long does book delivery take?</button>
+            <div class="content">
+                <p>Orders ship within 24 hours and arrive in 2–4 working days across Malaysia.</p>
+            </div>
+
+            <button type="button" class="collapsible">Do you offer free bookmarks and gift wrapping?</button>
+            <div class="content">
+                <p>Yes! Every order includes a free bookmark, and complimentary gift wrapping is available at checkout.</p>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image (Login / Sign Up) -->
+        <section id="member" class="form-img-container">
+            <form class="form-box" onsubmit="event.preventDefault(); alert('Welcome to Famous Book Store!');">
+                <h2 id="formTitle">Member Sign In</h2>
+                <label for="memberEmail"><b>Email</b></label>
+                <input id="memberEmail" type="email" placeholder="Enter your email" required>
+
+                <label for="memberPassword"><b>Password</b></label>
+                <input id="memberPassword" type="password" placeholder="Enter your password" required>
+
+                <button type="submit" class="btn" id="submitBtn">Sign In</button>
+                <p class="toggle-text">
+                    <span id="togglePrompt">New reader?</span>
+                    <a href="javascript:void(0)" id="toggleLink" onclick="toggleForm()">Join Book Club</a>
+                </p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
