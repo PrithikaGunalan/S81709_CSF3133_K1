@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+        Error 1 (Line 8): .banner had position: static instead of position: relative for positioning .banner-text.
+        Error 2 (Line 11-12): .banner-text used opaque rgb(0, 0, 0) instead of a semi-transparent rgba color.
+        Error 3 (Line 26): getElementsByClassName("slides") did not match class="slide".
+        Error 4 (Line 32): slides[slideIndex] was off-by-one; should be slides[slideIndex - 1].
+        Error 5 (Line 33): setTimeout(showSlides(), 3000) invoked the function immediately instead of passing showSlides.
+        Error 6 (Line 39): getElementById("Join") mismatched id="join".
+        Error 7 (Line 42): .style.width = progress missed "%" unit and allowed progress above 100.
+        Error 8 (Line 45): querySelector("collapsible") missed the "." class prefix (.collapsible).
+        Error 9 (Line 48): if (panel.style.display = "block") used assignment (=) instead of comparison (===).
+    -->
+
+    <!-- Fixed side navigation -->
+    <nav class="sidenav" aria-label="Page sections">
+        <a href="#top-banner">Banner</a>
+        <a href="#gallery-section">Highlights</a>
+        <a href="#registration-section">Registration</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <!-- Main content area offset from fixed sidebar -->
+    <div class="main-content">
+        <!-- Banner with semi-transparent overlay text -->
+        <header id="top-banner" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </header>
+
+        <!-- Automatic slideshow section -->
+        <section id="gallery-section" class="section-box">
+            <h2>Activity Highlights</h2>
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </section>
+
+        <!-- Volunteer registration progress bar -->
+        <section id="registration-section" class="section-box">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <p id="status-msg" aria-live="polite"></p>
+            <div class="button-group">
+                <button type="button" id="join">Join as Volunteer</button>
+                <button type="button" id="reset-btn">Reset</button>
+            </div>
+        </section>
+
+        <!-- Independent collapsible FAQ section -->
+        <section id="faq-section" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome to participate.</p></div>
+
+            <button type="button" class="collapsible">What should I bring to the event?</button>
+            <div class="content"><p>Please bring a reusable water bottle, cap, and comfortable attire.</p></div>
+
+            <button type="button" class="collapsible">Will e-certificates or merit points be provided?</button>
+            <div class="content"><p>Yes, verified volunteers will receive participation recognition after the event.</p></div>
+        </section>
+    </div>
+
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
