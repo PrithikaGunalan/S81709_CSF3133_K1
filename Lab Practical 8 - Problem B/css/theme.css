@@ -1,0 +1,168 @@
+/* =========================================================
+   1. Theme Variables and Bootstrap Overrides
+   ========================================================= */
+:root {
+  --tz-primary: #5b21b6;
+  --tz-primary-light: #7c3aed;
+  --tz-dark: #1e1b4b;
+  --tz-accent: #fbbf24;
+  --tz-accent-hover: #f59e0b;
+  --bs-primary: #5b21b6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  --bs-body-color: #1f2937;
+}
+
+/* =========================================================
+   2. Typography and Headings
+   ========================================================= */
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.section-heading {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.section-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--tz-accent);
+  border-radius: 2px;
+}
+
+/* =========================================================
+   3. Navigation Bar and Active Link Styling
+   ========================================================= */
+.tz-navbar {
+  background-color: var(--tz-primary);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.tz-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.82);
+  font-weight: 500;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.tz-navbar .nav-link:hover {
+  color: #ffffff;
+}
+
+.tz-navbar .nav-link.active {
+  color: var(--tz-accent);
+  border-bottom-color: var(--tz-accent);
+  font-weight: 600;
+}
+
+/* =========================================================
+   4. Hero Header Section
+   ========================================================= */
+.hero-banner {
+  background-image: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 55%, #5b21b6 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-illustration {
+  background-color: #17153b;
+  max-width: 340px;
+}
+
+/* =========================================================
+   5. Custom Branded Buttons
+   ========================================================= */
+.btn-accent {
+  background-color: var(--tz-accent);
+  border-color: var(--tz-accent);
+  color: #1e1b4b;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: var(--tz-accent-hover);
+  border-color: var(--tz-accent-hover);
+  color: #1e1b4b;
+}
+
+/* =========================================================
+   6. Product Cards and Hover Effects
+   ========================================================= */
+.card {
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.14);
+}
+
+.product-thumb {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+.thumb-mouse {
+  background-image: linear-gradient(135deg, #a78bfa 0%, #6d28d9 100%);
+}
+
+.thumb-hub {
+  background-image: linear-gradient(135deg, #f59e0b 0%, #7c3aed 100%);
+}
+
+.thumb-stand {
+  background-image: linear-gradient(135deg, #93c5fd 0%, #1e1b4b 100%);
+}
+
+.price-tag {
+  color: var(--tz-primary);
+  font-size: 1.05rem;
+}
+
+/* =========================================================
+   7. Contact Section and Footer
+   ========================================================= */
+.contact-section {
+  background-color: #f8f7fc;
+}
+
+footer {
+  background-color: #1e1b4b;
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 20px;
+}
+
+footer a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+footer a:hover {
+  color: var(--tz-accent);
+  text-decoration: underline;
+}

@@ -1,0 +1,197 @@
+:root {
+  --brand: #6D28D9;
+  --brand-dark: #2E1065;
+  --brand-sand: #FDF2F8;
+  --brand-accent: #DC2626;
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-color: #1E1B4B;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--bs-body-color);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Navbar & Brand Logo */
+.resort-navbar {
+  background-color: var(--brand-dark);
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+}
+
+.resort-navbar .navbar-brand {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.resort-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 500;
+  padding-bottom: 0.25rem;
+}
+
+.resort-navbar .nav-link:hover,
+.resort-navbar .nav-link:focus,
+.resort-navbar .nav-link.active {
+  color: #FCA5A5;
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Branded Accent Button */
+.btn-resort-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.btn-resort-accent:hover,
+.btn-resort-accent:focus {
+  background-color: #B91C1C;
+  border-color: #B91C1C;
+  color: #FFFFFF;
+}
+
+/* Hero Carousel */
+.hero-slide {
+  position: relative;
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 0;
+}
+
+.hero-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.42);
+  z-index: 0;
+}
+
+.hero-slide > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-slide-1 {
+  background-image: url("../images/chinasea.jpeg");
+}
+
+.hero-slide-2 {
+  background-image: url("../images/pantai.jpeg");
+}
+
+.hero-slide-3 {
+  background-image: url("../images/dining.jpeg");
+}
+/* Section Headings & Soft Band */
+.section-heading {
+  position: relative;
+  display: inline-block;
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.section-heading-left::after,
+.section-heading-center::after {
+  content: "";
+  display: block;
+  width: 52px;
+  height: 3px;
+  margin-top: 8px;
+  background: linear-gradient(90deg, var(--brand), var(--brand-accent));
+  border-radius: 2px;
+}
+
+.section-heading-center::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.resort-sand-section {
+  background-color: var(--brand-sand);
+}
+
+/* Room Cards */
+.room-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(46, 16, 101, 0.14);
+}
+
+.room-card-featured {
+  border: 1.5px solid var(--brand);
+}
+
+.room-card-img {
+  height: 195px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.room-card .card-title {
+  color: var(--brand-dark);
+}
+
+.room-card .card-text {
+  color: #475569;
+}
+
+.badge-popular {
+  background-color: var(--brand-accent);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.room-price {
+  color: var(--brand-dark);
+  font-size: 1.05rem;
+}
+
+/* Footer */
+.resort-footer {
+  background-color: var(--brand-dark);
+  color: #F8FAFC;
+}
+
+.resort-footer h3 {
+  font-family: var(--bs-body-font-family);
+  letter-spacing: 0.04em;
+  color: #FFFFFF;
+}
+
+.resort-footer p,
+.resort-footer div {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #FCA5A5;
+  text-decoration: underline;
+}
